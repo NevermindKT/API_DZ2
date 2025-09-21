@@ -1,0 +1,360 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\handlers\\deletebookcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\handlers\\deletebookcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\handlers\\updatebookcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\handlers\\updatebookcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\interfaces\\ibook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\interfaces\\ibook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\handlers\\getbookchangelogsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\handlers\\getbookchangelogsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\comands\u0026quires\\getbookchangelogsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\comands\u0026quires\\getbookchangelogsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\comands\u0026quires\\updatebookcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\comands\u0026quires\\updatebookcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\repositories\\booklogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\repositories\\booklogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\interfaces\\ibookchangelog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\interfaces\\ibookchangelog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\models\\bookchangelog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\models\\bookchangelog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\handlers\\getallbooksqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\handlers\\getallbooksqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\handlers\\getbookbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\handlers\\getbookbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\handlers\\createbookcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\handlers\\createbookcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\comands\u0026quires\\getallbooksquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\comands\u0026quires\\getallbooksquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\comands\u0026quires\\getbookbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\comands\u0026quires\\getbookbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\comands\u0026quires\\deletebookcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\comands\u0026quires\\deletebookcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\comands\u0026quires\\createbookcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\comands\u0026quires\\createbookcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|c:\\users\\nevermind\\source\\repos\\mvc_cqrs_books\\mvc_cqrs_books\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D89CF51A-E514-4937-9D67-690CFAE68C3A}|MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS.csproj|solutionrelative:mvc_cqrs_books\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetBookChangeLogsQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Handlers\\GetBookChangeLogsQueryHandler.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Handlers\\GetBookChangeLogsQueryHandler.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Handlers\\GetBookChangeLogsQueryHandler.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Handlers\\GetBookChangeLogsQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:49:01.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetBookChangeLogsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Comands\u0026Quires\\GetBookChangeLogsQuery.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Comands\u0026Quires\\GetBookChangeLogsQuery.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Comands\u0026Quires\\GetBookChangeLogsQuery.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Comands\u0026Quires\\GetBookChangeLogsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:48:36.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookLogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Repositories\\BookLogRepository.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Repositories\\BookLogRepository.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Repositories\\BookLogRepository.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Repositories\\BookLogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:42:27.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IBookChangeLog.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Interfaces\\IBookChangeLog.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Interfaces\\IBookChangeLog.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Interfaces\\IBookChangeLog.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Interfaces\\IBookChangeLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:41:59.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BookChangeLog.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Models\\BookChangeLog.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Models\\BookChangeLog.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Models\\BookChangeLog.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Models\\BookChangeLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:40:14.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Controllers\\BookController.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Controllers\\BookController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA5wDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:52:34.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetAllBooksQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Handlers\\GetAllBooksQueryHandler.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Handlers\\GetAllBooksQueryHandler.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Handlers\\GetAllBooksQueryHandler.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Handlers\\GetAllBooksQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:51:51.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GetBookByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Handlers\\GetBookByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Handlers\\GetBookByIdQueryHandler.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Handlers\\GetBookByIdQueryHandler.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Handlers\\GetBookByIdQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:51:27.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeleteBookCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Handlers\\DeleteBookCommandHandler.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Handlers\\DeleteBookCommandHandler.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Handlers\\DeleteBookCommandHandler.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Handlers\\DeleteBookCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:51:07.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateBookCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Handlers\\UpdateBookCommandHandler.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Handlers\\UpdateBookCommandHandler.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Handlers\\UpdateBookCommandHandler.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Handlers\\UpdateBookCommandHandler.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowA0AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:50:42.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateBookCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Handlers\\CreateBookCommandHandler.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Handlers\\CreateBookCommandHandler.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Handlers\\CreateBookCommandHandler.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Handlers\\CreateBookCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:49:55.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetAllBooksQuery.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Comands\u0026Quires\\GetAllBooksQuery.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Comands\u0026Quires\\GetAllBooksQuery.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Comands\u0026Quires\\GetAllBooksQuery.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Comands\u0026Quires\\GetAllBooksQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:49:16.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetBookByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Comands\u0026Quires\\GetBookByIdQuery.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Comands\u0026Quires\\GetBookByIdQuery.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Comands\u0026Quires\\GetBookByIdQuery.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Comands\u0026Quires\\GetBookByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:49:00.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DeleteBookCommand.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Comands\u0026Quires\\DeleteBookCommand.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Comands\u0026Quires\\DeleteBookCommand.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Comands\u0026Quires\\DeleteBookCommand.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Comands\u0026Quires\\DeleteBookCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:48:41.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateBookCommand.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Comands\u0026Quires\\UpdateBookCommand.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Comands\u0026Quires\\UpdateBookCommand.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Comands\u0026Quires\\UpdateBookCommand.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Comands\u0026Quires\\UpdateBookCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:48:23.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateBookCommand.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Comands\u0026Quires\\CreateBookCommand.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Comands\u0026Quires\\CreateBookCommand.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Comands\u0026Quires\\CreateBookCommand.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Comands\u0026Quires\\CreateBookCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:47:19.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Repositories\\BookRepository.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Repositories\\BookRepository.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Repositories\\BookRepository.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Repositories\\BookRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:46:21.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IBook.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Interfaces\\IBook.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Interfaces\\IBook.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Interfaces\\IBook.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Interfaces\\IBook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:45:41.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Models\\Book.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:40:06.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Program.cs",
+              "RelativeDocumentMoniker": "MVC_CQRS_BOOKS\\Program.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_CQRS_BOOKS\\MVC_CQRS_BOOKS\\Program.cs",
+              "RelativeToolTip": "MVC_CQRS_BOOKS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T10:30:17.285Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
